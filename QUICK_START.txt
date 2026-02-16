@@ -1,0 +1,81 @@
+╔════════════════════════════════════════════════════════════════╗
+║   HEALTHCARE BLOCKCHAIN - QUICK START (5 MINUTES)             ║
+╚════════════════════════════════════════════════════════════════╝
+
+STEP 1: DOWNLOAD & EXTRACT
+─────────────────────────────────────────────────────────────────
+1. Download: healthcare-blockchain-minimal.zip
+2. Right-click → Extract All
+3. Open the extracted folder
+
+
+STEP 2: OPEN IN GIT
+─────────────────────────────────────────────────────────────────
+Option A (Easiest):
+  • Open GitHub Desktop
+  • File → Clone Repository
+  • Paste: https://github.com/YOUR-USERNAME/healthcare-blockchain-app
+  • Click Clone
+
+Option B (Command Line):
+  • Open Terminal/Command Prompt
+  • Run: git clone https://github.com/YOUR-USERNAME/healthcare-blockchain-app
+  • Run: cd healthcare-blockchain-app
+
+
+STEP 3: INSTALL
+─────────────────────────────────────────────────────────────────
+In Terminal/Command Prompt:
+  npm install
+  (Wait 2-3 minutes)
+
+
+STEP 4: RUN LOCALLY
+─────────────────────────────────────────────────────────────────
+In Terminal/Command Prompt:
+  npm run dev
+
+Then open: http://localhost:3000/
+
+
+STEP 5: DEPLOY TO NETLIFY (FREE)
+─────────────────────────────────────────────────────────────────
+1. Go to: https://netlify.com
+2. Sign up with GitHub
+3. Click: New site from Git
+4. Select: healthcare-blockchain-app
+5. Click: Deploy
+6. Wait 2-3 minutes
+7. Your site is LIVE! 🎉
+
+
+STEP 6: DEMO
+─────────────────────────────────────────────────────────────────
+✓ Create Record → Provider Dashboard
+✓ Grant Access → Access Control
+✓ Verify Blockchain → Blockchain section
+✓ View Logs → Audit Logs
+
+
+FEATURES INCLUDED
+─────────────────────────────────────────────────────────────────
+✓ Medical Records with Blockchain Hashing
+✓ Access Control & Permissions
+✓ Audit Logging
+✓ Blockchain Verification
+✓ Role-Based Authentication
+✓ Real-Time Notifications
+✓ Professional Healthcare UI
+
+
+COMMANDS
+─────────────────────────────────────────────────────────────────
+npm install          → Install dependencies
+npm run dev          → Start local server
+npm run build        → Build for production
+npm test             → Run tests
+
+
+NEED HELP?
+─────────────────────────────────────────────────────────────────
+See DEPLOY_STEPS.md for detailed instructions
